@@ -1,0 +1,118 @@
+{
+  "project_info": {
+    "project_number": "308074927805",
+    "project_id": "fruteapp",
+    "storage_bucket": "fruteapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308074927805:android:ed15867cd368fc5b73c9d4",
+        "android_client_info": {
+          "package_name": "com.example.fruit_app_dashboard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "308074927805-mv49q3sbbaodghld0c27ik712iov129k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWPZ17x-BV7M8PCI4d43-gHQB1INjevXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "308074927805-mv49q3sbbaodghld0c27ik712iov129k.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "308074927805-lcae4i4g3v3aul3sa36bhop1ojcoq39n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fruitApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308074927805:android:e0b724cc9961828e73c9d4",
+        "android_client_info": {
+          "package_name": "com.example.fruits_app_dashboard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "308074927805-mv49q3sbbaodghld0c27ik712iov129k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWPZ17x-BV7M8PCI4d43-gHQB1INjevXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "308074927805-mv49q3sbbaodghld0c27ik712iov129k.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "308074927805-lcae4i4g3v3aul3sa36bhop1ojcoq39n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fruitApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308074927805:android:6e9b681c2b12a0eb73c9d4",
+        "android_client_info": {
+          "package_name": "com.shimaa.fruit_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "308074927805-mv49q3sbbaodghld0c27ik712iov129k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWPZ17x-BV7M8PCI4d43-gHQB1INjevXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "308074927805-mv49q3sbbaodghld0c27ik712iov129k.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "308074927805-lcae4i4g3v3aul3sa36bhop1ojcoq39n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fruitApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
